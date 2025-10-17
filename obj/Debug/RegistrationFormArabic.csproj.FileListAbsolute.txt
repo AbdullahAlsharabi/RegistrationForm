@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\bin\Debug\RegistrationFormArabic.exe
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\bin\Debug\RegistrationFormArabic.pdb
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\obj\Debug\RegistrationFormArabic.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\obj\Debug\RegistrationFormArabic.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\obj\Debug\RegistrationFormArabic.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\obj\Debug\RegistrationFormArabic.exe
+C:\Users\HP\source\repos\RegistrationFormArabic\RegistrationFormArabic\obj\Debug\RegistrationFormArabic.pdb
